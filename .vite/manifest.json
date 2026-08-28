@@ -1,0 +1,70 @@
+{
+  "_framework-C8DG36OL.js": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/framework-C8DG36OL.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-DbLKugnk.js"
+    ]
+  },
+  "_rolldown-runtime-DbLKugnk.js": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/rolldown-runtime-DbLKugnk.js",
+    "name": "rolldown-runtime"
+  },
+  "components/hydraulic-workbench.tsx": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/hydraulic-workbench-CJH4zQNq.js",
+    "name": "hydraulic-workbench",
+    "src": "components/hydraulic-workbench.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-DbLKugnk.js",
+      "_framework-C8DG36OL.js"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/app-route-prefetch-policy-CnZ8_Wtx.js",
+    "name": "app-route-prefetch-policy",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/layout-segment-context-BOdC49J0.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-DbLKugnk.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-C8DG36OL.js"
+    ]
+  },
+  "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/streamed-icons.js": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/streamed-icons-BxNXZF94.js",
+    "name": "streamed-icons",
+    "src": "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/streamed-icons.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-DbLKugnk.js",
+      "_framework-C8DG36OL.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "near-horizontal-water-pressure-lab/_next/static/chunks/index-DrJH_rMb.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-DbLKugnk.js",
+      "_framework-C8DG36OL.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
+      "virtual:vinext-app-browser-entry",
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/layout-segment-context.js",
+      "node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_ebcfee4a789b30940e58dd70cc5f0b4d/node_modules/vinext/dist/shims/streamed-icons.js",
+      "components/hydraulic-workbench.tsx"
+    ]
+  }
+}
