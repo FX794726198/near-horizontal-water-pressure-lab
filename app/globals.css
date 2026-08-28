@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-heading: var(--font-sans);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  --font-sans: Arial, Helvetica, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --background: #f2f4f1;
+  --foreground: #252a27;
+  --card: #ffffff;
+  --card-foreground: #252a27;
+  --popover: #ffffff;
+  --popover-foreground: #252a27;
+  --primary: #304b5e;
+  --primary-foreground: #ffffff;
+  --secondary: #e8ece8;
+  --secondary-foreground: #343936;
+  --muted: #ecefeb;
+  --muted-foreground: #6e7571;
+  --accent: #e9eff2;
+  --accent-foreground: #304b5e;
+  --destructive: #b6533f;
+  --border: #d9ddd8;
+  --input: #d7dad6;
+  --ring: #607d8b;
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    min-width: 320px;
+    background: var(--background);
+    font-family: var(--font-sans);
+  }
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
+
+::selection {
+  background: #cbd9df;
+  color: #203744;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #bec5c0 transparent;
+}
+
+@media (max-width: 680px) {
+  canvas {
+    min-width: 0;
+  }
+}
