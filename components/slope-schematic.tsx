@@ -350,9 +350,12 @@ function renderSlopeModel(
     }
   }
 
-  // Confined/unconfined transition D.
-  if (profile.confinedLengthM > 1e-7 && profile.confinedLengthM < params.slopeLengthM - 1e-7) {
-    const transitionX = profile.confinedLengthM * Math.cos(alpha);
+  // Every confined/unconfined transition is derived from the computed intervals.
+  const transitionXs = profile.confinedIntervalsProjectedM
+    .flatMap(([start, end]) => [start, end])
+    .filter((value) => value > projectedLength * 1e-8 && value < projectedLength * (1 - 1e-8))
+    .filter((value, index, values) => index === 0 || Math.abs(value - values[index - 1]) > projectedLength * 1e-8);
+  transitionXs.forEach((transitionX, transitionIndex) => {
     const transitionBottom = (projectedLength - transitionX) * Math.tan(alpha);
     context.strokeStyle = PALETTE.paper;
     context.lineWidth = Math.max(0.9, density);
@@ -364,8 +367,12 @@ function renderSlopeModel(
     context.setLineDash([]);
     context.fillStyle = PALETTE.paper;
     context.textAlign = 'left';
-    context.fillText('D', toX(transitionX) + 5 * density, toY(transitionBottom + thickness) - 10 * density);
-  }
+    context.fillText(
+      transitionXs.length === 1 ? 'D' : `D${transitionIndex + 1}`,
+      toX(transitionX) + 5 * density,
+      toY(transitionBottom + thickness) - 10 * density,
+    );
+  });
 
   // H1 and H3 guides.
   const drawHeadGuide = (x: number, value: number, label: string, align: 'left' | 'right') => {
